@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iron Pulse Fitness | Unleash Your Potential</title>
+  <meta name="description" content="Welcome to Iron Pulse Fitness. Achieve your health and fitness goals with our state-of-the-art strength training, group classes, and personal training. Join our supportive community today!">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header>
+    <div class="container">
+      <a href="#" class="logo">Iron<span>Pulse</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Classes</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#bookingModal" class="btn btn-primary btn-open-modal">Book a Free Tour</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home" style="background-image: url('assets/hero_bg.png');">
+    <div class="container">
+      <div class="scroll-animate scroll-delay-1">
+        <span class="hero-tag">Welcome to Iron Pulse Fitness</span>
+        <h1>Unleash Your Potential.<br><span class="text-gradient">Crush Your Goals.</span></h1>
+        <p>A premium training facility built for all fitness levels. Whether you want to build strength, lose weight, or improve your health, our community and coaches are here to support you every step of the way.</p>
+        <div class="hero-ctas">
+          <a href="#pricing" class="btn btn-primary">View Memberships</a>
+          <a href="#bookingModal" class="btn btn-secondary btn-open-modal">Book a Free Tour</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT & AMENITIES -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content scroll-animate">
+          <h3>Who We Are</h3>
+          <p>At Iron Pulse Fitness, we believe that fitness is a lifelong journey, not a destination. Our facility is designed to be a welcoming environment for everyone—from beginners taking their first steps to seasoned athletes pushing their limits.</p>
+          <p>We pride ourselves on our positive, community-focused culture. You won't just find top-tier equipment here; you'll find a supportive network of members and certified coaches who are dedicated to helping you succeed.</p>
+          <a href="#bookingModal" class="btn btn-primary btn-open-modal">Start Your Journey</a>
+        </div>
+        <div class="scroll-animate scroll-delay-1">
+          <div class="service-card" style="height: 400px;">
+            <img src="assets/strength_gear.png" alt="Premium gym floor and weights" class="service-img">
+            <div class="service-info">
+              <h4>Modern Facilities</h4>
+              <p>State-of-the-art training spaces designed to optimize your performance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Amenities Grid -->
+      <div class="section-header scroll-animate" style="margin-top: 100px; margin-bottom: 50px;">
+        <h2>World-Class Amenities</h2>
+        <p>Everything you need under one roof to make your workouts effective and enjoyable.</p>
+      </div>
+
+      <div class="amenities-list">
+        <!-- Amenity 1 -->
+        <div class="amenity-card glass-panel scroll-animate scroll-delay-1">
+          <div class="amenity-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 6.5 11 11"/><path d="m21 21-1-1"/><path d="m3 3 1 1"/><path d="m18.5 5.5 3 3"/><path d="m2.5 15.5 3 3"/><path d="m16 3 5 5"/><path d="m3 16 5 5"/></svg>
+          </div>
+          <h4>Top-tier Strength Equipment</h4>
+          <p>Premium free weights, power racks, pin-selected machines, and lifting platforms.</p>
+        </div>
+
+        <!-- Amenity 2 -->
+        <div class="amenity-card glass-panel scroll-animate scroll-delay-2">
+          <div class="amenity-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          </div>
+          <h4>Cardio Zone</h4>
+          <p>Modern treadmills, ellipticals, stairmasters, and rowers with personal screens.</p>
+        </div>
+
+        <!-- Amenity 3 -->
+        <div class="amenity-card glass-panel scroll-animate scroll-delay-3">
+          <div class="amenity-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h4>Group Fitness Studio</h4>
+          <p>Spacious, climate-controlled studio hosting daily instructor-led group classes.</p>
+        </div>
+
+        <!-- Amenity 4 -->
+        <div class="amenity-card glass-panel scroll-animate scroll-delay-1">
+          <div class="amenity-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M12 4v16"/><path d="M4 12h16"/></svg>
+          </div>
+          <h4>Clean Locker Rooms</h4>
+          <p>Secure digital lockers, high-pressure hot showers, and complimentary grooming products.</p>
+        </div>
+
+        <!-- Amenity 5 -->
+        <div class="amenity-card glass-panel scroll-animate scroll-delay-2">
+          <div class="amenity-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
+          </div>
+          <h4>Certified Personal Trainers</h4>
+          <p>Expert coaches available for customized training programs and nutritional guidance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLASS SCHEDULE / SERVICES -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header scroll-animate">
+        <h2>What We Offer</h2>
+        <p>Explore our premium fitness offerings designed to help you build strength, endurance, and flexibility.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card glass-panel scroll-animate scroll-delay-1">
+          <div class="service-info">
+            <h4>Free Weights</h4>
+            <p>Complete selection of dumbbells, Olympic barbells, kettlebells, and plates.</p>
+          </div>
+        </div>
+
+        <div class="service-card glass-panel scroll-animate scroll-delay-2">
+          <div class="service-info">
+            <h4>Functional Fitness</h4>
+            <p>Sleds, turf runs, medicine balls, and battle ropes for core conditioning.</p>
+          </div>
+        </div>
+
+        <div class="service-card glass-panel scroll-animate scroll-delay-3">
+          <div class="service-info">
+            <h4>Personal Training</h4>
+            <p>1-on-1 coaching customized to your exact physical and nutritional needs.</p>
+          </div>
+        </div>
+
+        <div class="service-card glass-panel scroll-animate scroll-delay-1">
+          <div class="service-info">
+            <h4>Group Classes</h4>
+            <p>High-energy HIIT, peaceful Yoga, and endurance-building Spin classes.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Calendar Schedule -->
+      <div class="schedule-container glass-panel scroll-animate">
+        <h3 style="text-align: center; text-transform: uppercase; font-size: 1.6rem; margin-bottom: 30px;">Weekly Class Schedule</h3>
+        
+        <!-- Day Selectors -->
+        <div class="schedule-tabs">
+          <button class="tab-btn active" data-day="mon">Monday</button>
+          <button class="tab-btn" data-day="tue">Tuesday</button>
+          <button class="tab-btn" data-day="wed">Wednesday</button>
+          <button class="tab-btn" data-day="thu">Thursday</button>
+          <button class="tab-btn" data-day="fri">Friday</button>
+          <button class="tab-btn" data-day="sat-sun">Sat - Sun</button>
+        </div>
+
+        <!-- Schedule Panels -->
+        <!-- MONDAY -->
+        <div class="schedule-day-panel active" id="day-mon">
+          <div class="schedule-item">
+            <span class="schedule-time">06:00 AM</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Sunrise HIIT</h4>
+              <span class="schedule-trainer">with Sarah Connor</span>
+            </div>
+            <span class="schedule-duration">45 Mins</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-time">09:00 AM</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Vinyasa Yoga</h4>
+              <span class="schedule-trainer">with Elena Rostova</span>
+            </div>
+            <span class="schedule-duration">60 Mins</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-time">05:30 PM</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Iron Pulse Conditioning</h4>
+              <span class="schedule-trainer">with Marcus Vance</span>
+            </div>
+            <span class="schedule-duration">50 Mins</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-time">06:30 PM</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Spin Fusion</h4>
+              <span class="schedule-trainer">with Coach David</span>
+            </div>
+            <span class="schedule-duration">45 Mins</span>
+          </div>
+        </div>
+
+        <!-- TUESDAY -->
+        <div class="schedule-day-panel" id="day-tue">
+          <div class="schedule-item">
+            <span class="schedule-time">07:00 AM</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Spin and Sweat</h4>
+              <span class="schedule-trainer">with Coach David</span>
+            </div>
+            <span class="schedule-duration">45 Mins</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-time">12:00 PM</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Lunch Express HIIT</h4>
+              <span class="schedule-trainer">with Sarah Connor</span>
+            </div>
+            <span class="schedule-duration">30 Mins</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-time">06:00 PM</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Power Lifting Foundations</h4>
+              <span class="schedule-trainer">with Marcus Vance</span>
+            </div>
+            <span class="schedule-duration">60 Mins</span>
+          </div>
+        </div>
+
+        <!-- WEDNESDAY -->
+        <div class="schedule-day-panel" id="day-wed">
+          <div class="schedule-item">
+            <span class="schedule-time">06:00 AM</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Sunrise HIIT</h4>
+              <span class="schedule-trainer">with Sarah Connor</span>
+            </div>
+            <span class="schedule-duration">45 Mins</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-time">09:00 AM</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Vinyasa Yoga</h4>
+              <span class="schedule-trainer">with Elena Rostova</span>
+            </div>
+            <span class="schedule-duration">60 Mins</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-time">05:30 PM</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Iron Pulse Conditioning</h4>
+              <span class="schedule-trainer">with Marcus Vance</span>
+            </div>
+            <span class="schedule-duration">50 Mins</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-time">07:00 PM</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Flexibility and Mobility</h4>
+              <span class="schedule-trainer">with Elena Rostova</span>
+            </div>
+            <span class="schedule-duration">45 Mins</span>
+          </div>
+        </div>
+
+        <!-- THURSDAY -->
+        <div class="schedule-day-panel" id="day-thu">
+          <div class="schedule-item">
+            <span class="schedule-time">07:00 AM</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Spin and Sweat</h4>
+              <span class="schedule-trainer">with Coach David</span>
+            </div>
+            <span class="schedule-duration">45 Mins</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-time">05:30 PM</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Core & Glute Blast</h4>
+              <span class="schedule-trainer">with Sarah Connor</span>
+            </div>
+            <span class="schedule-duration">45 Mins</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-time">06:30 PM</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Power Lifting Foundations</h4>
+              <span class="schedule-trainer">with Marcus Vance</span>
+            </div>
+            <span class="schedule-duration">60 Mins</span>
+          </div>
+        </div>
+
+        <!-- FRIDAY -->
+        <div class="schedule-day-panel" id="day-fri">
+          <div class="schedule-item">
+            <span class="schedule-time">06:00 AM</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Sunrise HIIT</h4>
+              <span class="schedule-trainer">with Sarah Connor</span>
+            </div>
+            <span class="schedule-duration">45 Mins</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-time">09:00 AM</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Vinyasa Yoga</h4>
+              <span class="schedule-trainer">with Elena Rostova</span>
+            </div>
+            <span class="schedule-duration">60 Mins</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-time">05:30 PM</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Iron Pulse Conditioning</h4>
+              <span class="schedule-trainer">with Marcus Vance</span>
+            </div>
+            <span class="schedule-duration">50 Mins</span>
+          </div>
+        </div>
+
+        <!-- SAT - SUN -->
+        <div class="schedule-day-panel" id="day-sat-sun">
+          <div class="schedule-item">
+            <span class="schedule-time">08:30 AM (Sat)</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Weekend HIIT Warrior</h4>
+              <span class="schedule-trainer">with Sarah Connor</span>
+            </div>
+            <span class="schedule-duration">50 Mins</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-time">10:00 AM (Sat)</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Ashtanga Flow</h4>
+              <span class="schedule-trainer">with Elena Rostova</span>
+            </div>
+            <span class="schedule-duration">75 Mins</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-time">09:00 AM (Sun)</span>
+            <div class="schedule-details">
+              <h4 class="schedule-title">Full Body Burnout</h4>
+              <span class="schedule-trainer">with Marcus Vance</span>
+            </div>
+            <span class="schedule-duration">60 Mins</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING & PLANS -->
+  <section class="pricing section" id="pricing">
+    <div class="container">
+      <div class="section-header scroll-animate">
+        <h2>Membership Plans</h2>
+        <p>Choose the tier that best fits your lifestyle and fitness objectives. No hidden fees.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Basic Plan -->
+        <div class="pricing-card glass-panel scroll-animate scroll-delay-1">
+          <div class="plan-name">Basic</div>
+          <div class="plan-price">
+            <span class="price-num">$29</span>
+            <span class="price-period">/ month</span>
+          </div>
+          <ul class="plan-features">
+            <li>Access to gym floor & cardio equipment</li>
+            <li>1x complimentary fitness assessment</li>
+            <li>Full locker room and shower access</li>
+          </ul>
+          <a href="#bookingModal" class="btn btn-secondary btn-open-modal">Get Started</a>
+        </div>
+
+        <!-- Standard Plan -->
+        <div class="pricing-card glass-panel popular scroll-animate scroll-delay-2">
+          <span class="popular-badge">Most Popular</span>
+          <div class="plan-name">Standard</div>
+          <div class="plan-price">
+            <span class="price-num">$49</span>
+            <span class="price-period">/ month</span>
+          </div>
+          <ul class="plan-features">
+            <li>Full gym access & equipment</li>
+            <li>Unlimited group fitness classes</li>
+            <li>1x complimentary guest pass per month</li>
+            <li>Full locker room and shower access</li>
+          </ul>
+          <a href="#bookingModal" class="btn btn-primary btn-open-modal">Get Started</a>
+        </div>
+
+        <!-- Premium VIP Plan -->
+        <div class="pricing-card glass-panel scroll-animate scroll-delay-3">
+          <div class="plan-name">Premium VIP</div>
+          <div class="plan-price">
+            <span class="price-num">$89</span>
+            <span class="price-period">/ month</span>
+          </div>
+          <ul class="plan-features">
+            <li>All Standard benefits included</li>
+            <li>2x 1-on-1 personal training sessions / mo</li>
+            <li>Unlimited guest passes</li>
+            <li>Complimentary towel service</li>
+            <li>10% off pro-shop merchandise</li>
+          </ul>
+          <a href="#bookingModal" class="btn btn-secondary btn-open-modal">Get Started</a>
+        </div>
+      </div>
+      <p class="pricing-disclaimer">* $30 sign-up fee applies to Basic and Standard plans. Cancel anytime with 30 days' notice.</p>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header scroll-animate">
+        <h2>What Our Members Say</h2>
+        <p>Real feedback from people who have transformed their lives at Iron Pulse.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card glass-panel scroll-animate scroll-delay-1">
+          <p class="testimonial-quote">"Finding a gym that feels welcoming can be tough, but Iron Pulse has the best community. The staff are friendly, and the facilities are always spotless. Highly recommend!"</p>
+          <div class="testimonial-user">
+            <div class="testimonial-name">
+              <h5>Alex Mercer</h5>
+              <p>Member for 1 Year</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card glass-panel scroll-animate scroll-delay-2">
+          <p class="testimonial-quote">"The group fitness classes are incredible! I especially love the HIIT workouts with Sarah. The trainers actually care about form, and standard memberships are such great value."</p>
+          <div class="testimonial-user">
+            <div class="testimonial-name">
+              <h5>Jessica Miller</h5>
+              <p>Member for 6 Months</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card glass-panel scroll-animate scroll-delay-3">
+          <p class="testimonial-quote">"Top-tier equipment. As someone focused on heavy strength training, I never have to wait long for a squat rack. The community has a highly motivating work ethic."</p>
+          <div class="testimonial-user">
+            <div class="testimonial-name">
+              <h5>Derek Stone</h5>
+              <p>Member for 2 Years</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR TRAINERS -->
+  <section class="trainers section">
+    <div class="container">
+      <div class="section-header scroll-animate">
+        <h2>Meet Our Coaches</h2>
+        <p>Our expert staff is here to guide, push, and support you throughout your fitness journey.</p>
+      </div>
+
+      <div class="trainers-grid">
+        <!-- Trainer 1 -->
+        <div class="trainer-card glass-panel scroll-animate scroll-delay-1">
+          <div class="trainer-img-wrapper">
+            <img src="assets/trainer_male.png" alt="Trainer Marcus" class="trainer-img">
+          </div>
+          <div class="trainer-body">
+            <h4>Marcus Vance</h4>
+            <span class="trainer-role">Head Strength Coach</span>
+            <p class="trainer-bio">With over 8 years of strength coaching experience, Marcus specializes in Olympic lifting, athletic performance, and helping members build a solid physical foundation.</p>
+          </div>
+        </div>
+
+        <!-- Trainer 2 -->
+        <div class="trainer-card glass-panel scroll-animate scroll-delay-2">
+          <div class="trainer-img-wrapper">
+            <img src="assets/trainer_female.png" alt="Coach Sarah" class="trainer-img">
+          </div>
+          <div class="trainer-body">
+            <h4>Sarah Connor</h4>
+            <span class="trainer-role">Group Fitness Lead / HIIT Specialist</span>
+            <p class="trainer-bio">Sarah brings high energy and passion to every HIIT and conditioning class. She is dedicated to making cardio training intense, fun, and accessible for everyone.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & FOOTER -->
+  <section class="contact-section section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        
+        <!-- Contact Form -->
+        <div class="contact-form-panel glass-panel scroll-animate">
+          <h3>Get In Touch</h3>
+          <div class="form-success-msg" id="contactSuccessMsg"></div>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="contactName">Name</label>
+              <input type="text" id="contactName" class="form-control" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email Address</label>
+              <input type="email" id="contactEmail" class="form-control" placeholder="name@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" class="form-control" placeholder="How can we help you?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Gym Info Panel -->
+        <div class="contact-info-panel scroll-animate scroll-delay-1">
+          <h3>Gym Details</h3>
+          
+          <div class="info-item">
+            <div class="info-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="info-details">
+              <h5>Phone Number</h5>
+              <p>+1 (555) 382-7636</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="info-details">
+              <h5>Email Address</h5>
+              <p>info@ironpulsefitness.com</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="info-details">
+              <h5>Physical Location</h5>
+              <p>104 Powerhouse Ave, Suite B&#10;Metropolis, NY 10001</p>
+            </div>
+          </div>
+
+          <div class="info-item" style="margin-top: 40px;">
+            <div class="info-details" style="width: 100%;">
+              <h5 style="margin-bottom: 16px;">Hours of Operation</h5>
+              <table class="hours-table">
+                <tr>
+                  <td>Monday - Friday</td>
+                  <td>5:00 AM – 10:00 PM</td>
+                </tr>
+                <tr>
+                  <td>Saturday - Sunday</td>
+                  <td>7:00 AM – 8:00 PM</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h4>Iron<span>Pulse</span></h4>
+          <p>Iron Pulse Fitness is a premium local training gym dedicated to helping members build strength, health, and confidence.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Our Classes</a></li>
+            <li><a href="#pricing">Membership Plans</a></li>
+            <li><a href="#testimonials">Member Reviews</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="#contact">Get In Touch</a></li>
+            <li><a href="tel:+15553827636">+1 (555) 382-7636</a></li>
+            <li><a href="mailto:info@ironpulsefitness.com">info@ironpulsefitness.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Iron Pulse Fitness. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOOKING MODAL (Book a Tour) -->
+  <div class="modal" id="bookingModal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content glass-panel">
+      <button class="modal-close" id="closeModal">&times;</button>
+      <h3 class="modal-title">Book a Free Tour</h3>
+      <p class="modal-desc">Fill out your details below and one of our coaches will reach out to schedule your private tour of the facility.</p>
+      
+      <div class="form-success-msg" id="modalSuccessMsg"></div>
+      
+      <form id="bookingForm">
+        <div class="form-group">
+          <label for="modalName">Full Name</label>
+          <input type="text" id="modalName" class="form-control" placeholder="John Doe" required>
+        </div>
+        <div class="form-group">
+          <label for="modalEmail">Email Address</label>
+          <input type="email" id="modalEmail" class="form-control" placeholder="john@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="modalPhone">Phone Number</label>
+          <input type="tel" id="modalPhone" class="form-control" placeholder="(555) 000-0000" required>
+        </div>
+        <div class="form-group">
+          <label for="modalTime">Preferred Time</label>
+          <select id="modalTime" class="form-control">
+            <option value="morning">Morning (5:00 AM - 11:00 AM)</option>
+            <option value="midday">Midday (11:00 AM - 4:00 PM)</option>
+            <option value="evening" selected>Evening (4:00 PM - 10:00 PM)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Request Tour</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
